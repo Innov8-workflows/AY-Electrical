@@ -1,0 +1,848 @@
+<!-- innov8 site-kit - golden body.
+     Copied per project into _src/body.html, then edited for the client.
+     Section order is the house standard: see rules/HOUSE-RULES.md. Do not
+     reorder it. Double-brace tokens are filled from site.config.js `tokens`; anything
+     left unresolved is reported by check.js. -->
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="{{BUSINESS}} home">
+      <span class="logo-mark" style="background-image:{{VAR:logo.png}}" role="img" aria-label="{{BUSINESS}} logo"></span>
+      <span class="brand-txt">
+        <b>{{BUSINESS_SHORT}}</b>
+        <span>Electrical</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#transformations">Transformations</a>
+      <a href="#gallery">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About</a>
+      <a href="#areas">Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-call" href="tel:{{PHONE_TEL}}" data-track="call">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="lbl">{{PHONE}}</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MOBILE DRAWER ================= -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="drawer-top">
+    <a class="brand" href="#top">
+      <span class="logo-mark" style="background-image:{{VAR:logo.png}}" aria-hidden="true"></span>
+      <span class="brand-txt"><b>{{BUSINESS_SHORT}}</b><span>Electrical</span></span>
+    </a>
+    <button class="burger" id="closeDrawer" aria-label="Close menu" style="display:flex">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+  <nav>
+    <a href="#services">Services <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="#transformations">Transformations <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="#gallery">Our Work <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="#reviews">Reviews <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="#about">About <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="#areas">Areas <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <a href="#contact">Contact <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn btn-primary btn-block" href="tel:{{PHONE_TEL}}" data-track="call">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call {{PHONE}}
+    </a>
+    <a class="btn btn-ghost btn-block" href="https://wa.me/{{PHONE_WA}}" target="_blank" rel="noopener">Message on WhatsApp</a>
+  </div>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero s-dark" id="top">
+  <div class="hero-media" id="heroMedia">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto"
+           poster="{{ASSET:hero_poster.jpg}}" aria-hidden="true"
+           style="object-position:center 8%">
+      <source src="{{ASSET:hero.mp4}}" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-scrim"></div>
+
+  <div class="hero-in">
+    <span class="hero-logo logo-mark" style="background-image:{{VAR:logo-wide.png}};aspect-ratio:3.4/1;width:min(88vw,540px)" role="img" aria-label="{{BUSINESS}}"></span>
+    <h1>Commercial and domestic electricians in <em>{{TOWN}}</em></h1>
+    <p class="hero-sub">First fix to handover on commercial fit-out, plus domestic lighting, rewires, EV charge points and fault finding. Tested and certificated on completion.</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#contact">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+        Get a price
+      </a>
+      <a class="btn btn-ghost" href="tel:{{PHONE_TEL}}" data-track="call">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        {{PHONE}}
+      </a>
+    </div>
+    <div class="hero-strip">
+      <span class="hero-chip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>{{TOWN}} and surrounding areas</span>
+      <span class="hero-chip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg>Commercial and domestic</span>
+      <span class="hero-chip opt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Tested and certificated</span>
+    </div>
+  </div>
+  </div>
+  <div class="hero-dots" id="heroDots" aria-hidden="true"></div>
+</section>
+
+<!-- ================= TRUST ================= -->
+<section class="trust s-dark">
+  <div class="wrap" style="padding-inline:0">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <b>{{TOWN}} based</b><span>Covering {{TOWN}} and the surrounding areas</span>
+      </div>
+      <div class="trust-item">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+        <b>Commercial and domestic</b><span>Fit-out programmes and homes, same pair of hands</span>
+      </div>
+      <div class="trust-item">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
+        <b>Certificate on completion</b><span>Installation work tested and the paperwork issued</span>
+      </div>
+      <div class="trust-item">
+        <svg class="icon" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
+        <b>Accreditations <span class="ph">Placeholder</span></b><span>Send your scheme and insurance logos and they go here</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="sec s-light" id="services">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">What we do</span>
+      <h2 class="title">Electrical services in {{TOWN}}</h2>
+      <p class="lede">From a single light fitting to the full electrical package on a fit-out, priced clearly and left tested.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv">
+        <div class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></div>
+        <h3>Lighting Design and Installation</h3>
+        <p>Feature, cove, linear and emergency lighting set out properly, so the finished space looks the way it was drawn.</p>
+      </article>
+      <article class="svc rv">
+        <div class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></div>
+        <h3>Commercial Fit-Out</h3>
+        <p>The full electrical package on shops, salons and offices, from containment and sub-mains through to handover.</p>
+      </article>
+      <article class="svc rv">
+        <div class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z"/><path d="m2 22 3-3"/><path d="M7.5 13.5 10 11"/><path d="M10.5 16.5 13 14"/><path d="m18 3-4 4h6l-4 4"/></svg></div>
+        <h3>EV Charge Points</h3>
+        <p>Home and workplace charge points installed on their own protected circuit and commissioned before we leave.</p>
+      </article>
+      <article class="svc rv">
+        <div class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 19a1 1 0 0 1-1-1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1z"/><path d="M17 21v-2"/><path d="M19 14V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V10"/><path d="M21 21v-2"/><path d="M3 5V3"/><path d="M4 10a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2z"/><path d="M7 5V3"/></svg></div>
+        <h3>Consumer Units and Rewires</h3>
+        <p>Full and partial rewires and board changes, planned around you still being able to use the building.</p>
+      </article>
+      <article class="svc rv">
+        <div class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18v-6a5 5 0 1 1 10 0v6"/><path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z"/><path d="M21 12h1"/><path d="M18.5 4.5 18 5"/><path d="M2 12h1"/><path d="M12 2v1"/><path d="m4.929 4.929.707.707"/><path d="M12 12v6"/></svg></div>
+        <h3>Fire Alarm and Emergency Lighting</h3>
+        <p>Panels, call points, detection and emergency lighting installed, commissioned and logged.</p>
+      </article>
+      <article class="svc rv">
+        <div class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 11 2 2 4-4"/><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h3>Testing and Fault Finding</h3>
+        <p>Periodic inspection, landlord reports, and tripping circuits traced back to the cause rather than patched over.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRANSFORMATIONS ================= -->
+<section class="sec trans s-dark" id="transformations">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Before and after</span>
+      <h2 class="title">Real jobs, before and after</h2>
+      <p class="lede">One job filmed from bare drops to switch on, and one shot before and after. Drag the handle on the second to compare.</p>
+    </div>
+    <div class="zig">
+
+      <article class="zig-row rv">
+        <div class="zig-media">
+          <video autoplay muted loop playsinline preload="auto" poster="{{ASSET:t1_poster.jpg}}"
+                 role="img" aria-label="Five bare lighting drops on a kitchen ceiling become five glass pendants, hung level and lit">
+            <source src="{{ASSET:t1.mp4}}" type="video/mp4">
+          </video>
+        </div>
+        <div class="zig-copy">
+          <span class="num">Project 01</span>
+          <h3>Kitchen pendant lighting, from bare drops to switch on</h3>
+          <p>Five drops left hanging off a set out line across the ceiling. The positions were marked to centre on the island below, the ceiling made good around each one, then the pendants hung, levelled and lamped so the run reads dead straight from either end of the room.</p>
+          <div class="zig-tags"><span>Set out to the island</span><span>Ceiling made good</span><span>Five pendants hung</span><span>Levelled and lamped</span></div>
+        </div>
+      </article>
+
+      <article class="zig-row rv">
+        <div class="zig-media">
+          <div class="ba" data-ba>
+            <img src="{{ASSET:t2_before.jpg}}" alt="A kitchen island lit by four clear glass pendants on chrome fittings">
+            <div class="after-wrap"><img src="{{ASSET:t2_after.jpg}}" alt="The same island with the pendants changed to brass fittings and the ceiling downlights on"></div>
+            <div class="ba-lbl b">Before</div>
+            <div class="ba-lbl a">After</div>
+            <div class="ba-handle"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="m9 7-5 5 5 5"/><path d="m15 7 5 5-5 5"/></svg></span></div>
+          </div>
+        </div>
+        <div class="zig-copy">
+          <span class="num">Project 02</span>
+          <h3>Island pendants swapped from chrome to brass</h3>
+          <p>The same four drops over the island, with the cool chrome fittings taken off and warmer brass ones hung in their place, then relamped. In the after shot the ceiling downlights are on as well, so the far end of the room reads as bright as the run over the island.</p>
+          <div class="zig-tags"><span>Four fittings swapped</span><span>Chrome out, brass in</span><span>Relamped</span><span class="ph">Placeholder</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="center" style="margin-top:34px">
+      <p class="lede" style="font-size:13.5px"><span class="ph">Placeholder</span> Send more clips like this one and each drops in as another row, alternating left and right down the page.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="sec s-tint" id="gallery">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Our work</span>
+      <h2 class="title">Recent work</h2>
+      <p class="lede">Domestic and commercial jobs finished in and around {{TOWN}}.</p>
+    </div>
+    <div class="gal rv" id="gal">
+      <figure class="big"><img loading="lazy" src="{{ASSET:g1.jpg}}" alt="Wall lights washing up and down a hallway wall beside framed artwork"><figcaption>Hallway wall lighting</figcaption></figure>
+      <figure><img loading="lazy" src="{{ASSET:g2.jpg}}" alt="A house front lit at night by soffit downlights and wall lights, with an EV charge point beside the garage"><figcaption>Exterior lighting and EV charge point</figcaption></figure>
+      <figure><img loading="lazy" src="{{ASSET:g3.jpg}}" alt="A consumer unit with the cover off, showing labelled breakers and dressed cabling"><figcaption>Consumer unit and emergency lighting test switches</figcaption></figure>
+      <figure><img loading="lazy" src="{{ASSET:g4.jpg}}" alt="A wall mounted fire alarm control panel with a break glass call point beside it"><figcaption>Fire alarm panel and call points</figcaption></figure>
+      <figure><img loading="lazy" src="{{ASSET:g5.jpg}}" alt="Three black and brass pendants over a kitchen island in a finished open plan kitchen"><figcaption>Kitchen island pendant run</figcaption></figure>
+      <figure><img loading="lazy" src="{{ASSET:g6.jpg}}" alt="A black EV charge point mounted on a red brick external wall"><figcaption>EV charge point on an external wall</figcaption></figure>
+      <figure><img loading="lazy" src="{{ASSET:g7.jpg}}" alt="An open distribution board with a row of breakers and colour coded cores dressed to the busbar"><figcaption>Distribution board, second fix</figcaption></figure>
+      <figure><img loading="lazy" src="{{ASSET:g8.jpg}}" alt="Two wall lights washing light up and down either side of a window recess"><figcaption>Wall lights in a window recess</figcaption></figure>
+      <figure><img loading="lazy" src="{{ASSET:g9.jpg}}" alt="A chrome feature light hanging in a tall white stairwell"><figcaption>Feature light in a stairwell</figcaption></figure>
+    </div>
+
+    <div class="work-cta rv">
+      <button class="btn btn-primary" id="workOpen" type="button">
+        <svg class="icon" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+        View all our work
+      </button>
+      <div class="work-count">
+        <svg class="icon" viewBox="0 0 24 24" style="width:15px;height:15px"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+        <span id="workCount">9</span> job photographs
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="sec why s-light" id="why">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Why choose us</span>
+      <h2 class="title">Neat is not cosmetic</h2>
+      <p class="lede">Anyone can make a light come on. The difference shows the next time somebody has to open the board.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card rv">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
+        <h3>Certificate on completion</h3>
+        <p>Installation work is tested and the certificate is issued when we finish. You get the paperwork, not a promise of it.</p>
+      </article>
+      <article class="why-card rv">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M14 6a6 6 0 0 1 6 6v3"/><path d="M4 15v-3a6 6 0 0 1 6-6"/><rect x="2" y="15" width="20" height="4" rx="1"/></svg>
+        <h3>We work alongside other trades</h3>
+        <p>Used to fit-out programmes, so first fix lands when the ceiling grid needs it and second fix does not hold up handover.</p>
+      </article>
+      <article class="why-card rv">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 19a1 1 0 0 1-1-1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1z"/><path d="M17 21v-2"/><path d="M19 14V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V10"/><path d="M21 21v-2"/><path d="M3 5V3"/><path d="M4 10a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2z"/><path d="M7 5V3"/></svg>
+        <h3>Boards you can actually read</h3>
+        <p>Containment set out square and every way labelled, because that is what turns the next fault into a ten minute job.</p>
+      </article>
+      <article class="why-card rv">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <h3>Genuinely local</h3>
+        <p>Based in {{TOWN}} and working across the surrounding areas, so we are close by if something needs looking at again.</p>
+      </article>
+      <article class="why-card rv">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <h3>One point of contact</h3>
+        <p>The person who prices the job is the person on site. Nothing gets lost between the quote and the work.</p>
+      </article>
+      <article class="why-card rv">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg>
+        <h3>Commercial and domestic</h3>
+        <p>From a full shop fit-out to a single consumer unit change, handled by the same team.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="sec rev s-tint" id="reviews">
+  <div class="wrap">
+    <div class="rev-head rv">
+      <div>
+        <span class="eyebrow">Reviews</span>
+        <h2 class="title">What our customers say</h2>
+        <p class="lede" style="margin-top:10px">Every review below is placeholder text. Send your real ones over and they drop straight in.</p>
+      </div>
+      <div class="rev-score">
+        <div>
+          <b style="color:var(--brand-dp)">?.?</b>
+          <small><span class="ph">Placeholder</span></small>
+        </div>
+        <div>
+          <div class="stars muted" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+          </div>
+          <div style="font-size:12.5px;color:var(--paper-muted);margin-top:4px">Send your Google rating and review count</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rev-view rv" id="revView">
+      <div class="rev-track" id="revTrack"></div>
+    </div>
+    <div class="rev-ctl">
+      <button class="rev-arrow" id="revPrev" aria-label="Previous reviews">
+        <svg class="icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <div class="rev-pages" id="revPages"></div>
+      <button class="rev-arrow" id="revNext" aria-label="Next reviews">
+        <svg class="icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="rev-plat rv">
+      <p class="rev-plat-lede"><span class="ph">Placeholder</span> Demonstration links only. Reviews can be pulled in from every platform you are listed on.</p>
+      <div class="plat-row">
+        <a class="plat plat-google" href="#" aria-label="Read our reviews on Google">
+          <span class="plat-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></span>
+          <span class="plat-txt"><b>Google Reviews</b><span>Read them on Google</span></span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a>
+        <a class="plat plat-fb" href="#" aria-label="Read our reviews on Facebook">
+          <span class="plat-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></span>
+          <span class="plat-txt"><b>Facebook Reviews</b><span>Read them on Facebook</span></span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a>
+        <a class="plat plat-cat" href="#" aria-label="Read our reviews on Checkatrade">
+          <span class="plat-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#16357A"/><path d="m7 12.4 3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="plat-txt"><b>Checkatrade</b><span>Read them on Checkatrade</span></span>
+          <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="sec s-light" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-media rv">
+        <div class="main"><img loading="lazy" src="{{ASSET:about1.jpg}}" alt="The {{BUSINESS}} van parked outside a job"></div>
+        <div class="inset"><img loading="lazy" src="{{ASSET:about2.jpg}}" alt="{{BUSINESS}} livery on the side of the van"></div>
+      </div>
+      <div class="about-copy rv">
+        <span class="eyebrow">Meet the owner</span>
+        <h2>{{BUSINESS}}</h2>
+        <p>{{BUSINESS}} is run by {{OWNER}}, covering {{TOWN}} and the surrounding areas. The work splits between commercial fit-out and domestic installations, and it is the same pair of hands on both.</p>
+        <p>Lighting is where most of it ends up. Setting a run out so it centres on what is underneath it, and getting the ceiling made good around every fitting, is the part that makes a room look finished rather than just wired.</p>
+        <p><span class="ph">Placeholder</span> Your own story goes here. How long you have been contracting, where you served your time, and the kind of work the business is built around. Two or three sentences in your words and this paragraph gets rewritten.</p>
+        <div class="about-sign">
+          <span class="logo-mark logo-tile" style="background-image:{{VAR:logo.png}}" aria-hidden="true"></span>
+          <div>
+            <b>{{OWNER}}</b>
+            <span>Owner, {{BUSINESS}}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AREAS =================
+     areas.jpg is a wide establishing shot of finished work - the same job as a
+     hero slide, not a detail crop. The scrim over it is heavy on purpose: this
+     band is a text panel first and a picture second. If a project genuinely has
+     no suitable photograph, delete both divs below and the section falls back to
+     the flat brand band on its own. -->
+<section class="sec areas s-brand" id="areas">
+  <div class="areas-bg" style="background-image:{{VAR:areas.jpg}}" role="img" aria-label="A finished kitchen lit by pendant lights over the island and recessed downlights across the ceiling"></div>
+  <div class="areas-scrim"></div>
+  <div class="wrap">
+    <div class="area-wrap">
+      <div class="rv">
+        <span class="eyebrow">Where we work</span>
+        <h2 class="title">{{TOWN}} and the surrounding areas</h2>
+        <p class="lede"><span class="ph">Placeholder</span> Send the towns you cover and they get listed here. If a job is just outside them it is still worth asking.</p>
+        <div class="hero-btns" style="justify-content:flex-start;margin-top:24px">
+          <a class="btn btn-primary" href="#contact">Check your postcode</a>
+        </div>
+      </div>
+      <div class="chips rv">
+        <span class="chip core"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>{{TOWN}}</span>
+        <span class="chip ph-chip"><span class="ph">Placeholder</span>Send your full town list</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="sec s-tint" id="contact">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Get in touch</span>
+      <h2 class="title">Tell us about the job</h2>
+      <p class="lede">Fill this in and it opens WhatsApp with your details already written out.</p>
+    </div>
+    <div class="form-grid">
+      <div class="contact-list rv">
+        <a class="contact-row" href="tel:{{PHONE_TEL}}" data-track="call">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div><small>Call or text</small><b>{{PHONE}}</b></div>
+        </a>
+        <div class="contact-row">
+          <svg class="icon" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <div><small>Email</small><b><span class="ph">Placeholder</span> Address to confirm</b></div>
+        </div>
+        <div class="contact-row">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          <div><small>Facebook</small><b><span class="ph">Placeholder</span> Page link to confirm</b></div>
+        </div>
+        <div class="contact-row dupe">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><small>Coverage</small><b>{{TOWN}} and surrounding areas</b></div>
+        </div>
+        <div class="contact-row">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div><small>Opening hours</small><b><span class="ph">Placeholder</span> To confirm</b></div>
+        </div>
+      </div>
+
+      <form id="quoteForm" class="rv" novalidate>
+        <div class="f2">
+          <label class="field"><span>Your name</span><input type="text" name="name" required autocomplete="name" placeholder="Jane Smith"></label>
+          <label class="field"><span>Phone</span><input type="tel" name="phone" required autocomplete="tel" placeholder="07000 000000"></label>
+        </div>
+        <div class="f2">
+          <label class="field"><span>Town or postcode</span><input type="text" name="area" autocomplete="postal-code" placeholder="{{TOWN}}, LS1"></label>
+          <label class="field"><span>What do you need</span>
+            <select name="service">
+              <option>Lighting design and installation</option>
+              <option>Commercial fit-out</option>
+              <option>EV charge point</option>
+              <option>Consumer unit or rewire</option>
+              <option>Fire alarm or emergency lighting</option>
+              <option>Testing or fault finding</option>
+              <option>Something else</option>
+            </select>
+          </label>
+        </div>
+        <label class="field"><span>Tell us about the job</span><textarea name="detail" placeholder="What needs doing, roughly where, and any timescale."></textarea></label>
+        <button class="btn btn-primary btn-block" type="submit">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+          Send via WhatsApp
+        </button>
+        <p class="form-note">This opens WhatsApp with your message ready to send. Nothing is sent until you press send yourself.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="sec cta s-dark">
+  <video class="cta-bg" autoplay muted loop playsinline preload="auto"
+         poster="{{ASSET:cta_poster.jpg}}" aria-hidden="true"
+         style="width:100%;height:100%;object-fit:cover;object-position:center 75%">
+    <source src="{{ASSET:cta.mp4}}" type="video/mp4">
+  </video>
+  <div class="cta-scrim"></div>
+  <div class="wrap rv">
+    <h2>Need a price on some electrical work</h2>
+    <p>Send a couple of photographs or the drawings and you will get a straight answer on cost and programme.</p>
+    <div class="hero-btns">
+      <a class="btn btn-cyan" href="tel:{{PHONE_TEL}}" data-track="call">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call {{PHONE}}
+      </a>
+      <a class="btn btn-ghost" href="https://wa.me/{{PHONE_WA}}" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        WhatsApp us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot s-dark">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="logo-mark" style="background-image:{{VAR:logo.png}}" role="img" aria-label="{{BUSINESS}}"></span>
+        <p>Commercial and domestic electrical contractors across {{TOWN}} and the surrounding areas. Fit-out, lighting, EV charge points, fire alarms, testing and fault finding.</p>
+        <div class="socials">
+          <a href="https://wa.me/{{PHONE_WA}}" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Lighting design and installation</a></li>
+          <li><a href="#services">Commercial fit-out</a></li>
+          <li><a href="#services">EV charge points</a></li>
+          <li><a href="#services">Consumer units and rewires</a></li>
+          <li><a href="#services">Fire alarm and emergency lighting</a></li>
+          <li><a href="#services">Testing and fault finding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Areas covered</h4>
+        <ul>
+          <li>{{TOWN}}</li>
+          <li>And the surrounding areas</li>
+          <li><span class="ph">Placeholder</span> Full town list to confirm</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="tel:{{PHONE_TEL}}" data-track="call">{{PHONE}}</a></li>
+          <li><a href="https://wa.me/{{PHONE_WA}}" target="_blank" rel="noopener">WhatsApp us</a></li>
+          <li><span class="ph">Placeholder</span> Email address to confirm</li>
+          <li><span class="ph">Placeholder</span> Facebook page to confirm</li>
+        </ul>
+        <div class="accred"><span class="ph">Placeholder</span> Scheme and insurance logos go here once the certificates are supplied.</div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <small>Copyright 2026 {{BUSINESS}}. All rights reserved.</small>
+      <small>Website by <a href="https://innov8workflows.co.uk" target="_blank" rel="noopener">Innov8 Workflows</a></small>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= WHATSAPP FLOAT ================= -->
+<a class="wa" href="https://wa.me/{{PHONE_WA}}" target="_blank" rel="noopener" aria-label="Message us on WhatsApp" data-track="whatsapp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+<!-- ================= OUR WORK (full panel) ================= -->
+<div class="work" id="work" role="dialog" aria-modal="true" aria-labelledby="workTitle" aria-hidden="true">
+  <header class="work-top">
+    <div class="work-top-in">
+      <div class="work-id">
+        <span class="logo-mark" style="background-image:{{VAR:logo.png}}" aria-hidden="true"></span>
+        <div>
+          <b id="workTitle">Our Work</b>
+          <span>Commercial and domestic electrical work across {{TOWN}} and the surrounding areas</span>
+        </div>
+      </div>
+      <button class="work-close" id="workClose" type="button">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        <span class="lbl">Close</span>
+      </button>
+    </div>
+  </header>
+  <div class="work-body">
+    <div class="work-grid" id="workGrid"></div>
+    <div class="work-foot">
+      <a class="btn btn-primary" href="#contact" id="workQuote">Get a price for your job</a>
+      <a class="btn btn-ghost" href="tel:{{PHONE_TEL}}" data-track="call" style="color:#EAF0E8;border-color:rgba(255,255,255,.26)">{{PHONE}}</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project photo">
+  <button class="lb-close" id="lbClose" aria-label="Close"><svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Previous"><svg class="icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-nav next" id="lbNext" aria-label="Next"><svg class="icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var WA = "{{PHONE_WA}}";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- nav ---------- */
+  var nav = document.getElementById("nav");
+  var onScroll = function(){ nav.classList.toggle("solid", window.scrollY > 40); };
+  onScroll(); window.addEventListener("scroll", onScroll, {passive:true});
+
+  var drawer = document.getElementById("drawer"), burger = document.getElementById("burger");
+  var openD = function(o){
+    drawer.classList.toggle("open", o);
+    burger.setAttribute("aria-expanded", o ? "true" : "false");
+    document.body.style.overflow = o ? "hidden" : "";
+  };
+  burger.addEventListener("click", function(){ openD(true); });
+  document.getElementById("closeDrawer").addEventListener("click", function(){ openD(false); });
+  drawer.querySelectorAll("nav a").forEach(function(a){ a.addEventListener("click", function(){ openD(false); }); });
+
+  /* ---------- hero slider (swap for a video by replacing #heroMedia contents) ---------- */
+  var slides = Array.prototype.slice.call(document.querySelectorAll(".hero-slide"));
+  var dotsBox = document.getElementById("heroDots"), hi = 0, heroTimer;
+  if (slides.length > 1){
+    slides.forEach(function(_, i){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = i === 0 ? "on" : "";
+      b.setAttribute("aria-label", "Slide " + (i+1));
+      b.addEventListener("click", function(){ goHero(i); restartHero(); });
+      dotsBox.appendChild(b);
+    });
+    var goHero = function(n){
+      hi = (n + slides.length) % slides.length;
+      slides.forEach(function(s, i){ s.classList.toggle("on", i === hi); });
+      dotsBox.querySelectorAll("button").forEach(function(b, i){ b.classList.toggle("on", i === hi); });
+    };
+    var restartHero = function(){
+      clearInterval(heroTimer);
+      heroTimer = setInterval(function(){ goHero(hi + 1); }, 6000);
+    };
+    restartHero();
+  } else if (dotsBox) { dotsBox.style.display = "none"; }
+
+  /* ---------- before / after sliders ---------- */
+  document.querySelectorAll("[data-ba]").forEach(function(ba){
+    var drag = false;
+    var set = function(clientX){
+      var r = ba.getBoundingClientRect();
+      var p = Math.min(100, Math.max(0, ((clientX - r.left) / r.width) * 100));
+      ba.style.setProperty("--pos", p.toFixed(2) + "%");
+    };
+    var down = function(e){ drag = true; set(e.touches ? e.touches[0].clientX : e.clientX); };
+    var move = function(e){
+      if (!drag) return;
+      if (e.touches) { set(e.touches[0].clientX); }
+      else { e.preventDefault(); set(e.clientX); }
+    };
+    var up = function(){ drag = false; };
+    ba.addEventListener("mousedown", down);
+    ba.addEventListener("touchstart", down, {passive:true});
+    window.addEventListener("mousemove", move);
+    window.addEventListener("touchmove", move, {passive:true});
+    window.addEventListener("mouseup", up);
+    window.addEventListener("touchend", up);
+    ba.addEventListener("click", function(e){ set(e.clientX); });
+  });
+
+  /* ---------- gallery, Our Work panel and lightbox ---------- */
+  var gal = document.getElementById("gal");
+  var galFigs = Array.prototype.slice.call(gal.querySelectorAll("figure"));
+  var figs = galFigs.map(function(f){ return f.querySelector("img"); });
+  var countEl = document.getElementById("workCount");
+  if (countEl) countEl.textContent = figs.length;
+
+  var lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg"), li = 0;
+  var work = document.getElementById("work"), workGrid = document.getElementById("workGrid");
+  var lockScroll = function(on){ document.body.style.overflow = on ? "hidden" : ""; };
+
+  var openLb = function(i){
+    li = (i + figs.length) % figs.length;
+    lbImg.src = figs[li].src;
+    lbImg.alt = figs[li].alt;
+    lb.classList.add("open");
+    lockScroll(true);
+  };
+  var closeLb = function(){
+    lb.classList.remove("open");
+    // the Our Work panel is its own scroll container, so only release the page
+    // scroll lock if that panel is not still open behind the lightbox
+    lockScroll(work.classList.contains("open"));
+  };
+  galFigs.forEach(function(f, i){ f.addEventListener("click", function(){ openLb(i); }); });
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  document.getElementById("lbPrev").addEventListener("click", function(e){ e.stopPropagation(); openLb(li - 1); });
+  document.getElementById("lbNext").addEventListener("click", function(e){ e.stopPropagation(); openLb(li + 1); });
+  lb.addEventListener("click", function(e){ if (e.target === lb) closeLb(); });
+
+  /* the panel is populated once, on first open, by cloning the gallery figures.
+     Cloning copies the data URI by reference, so nothing is embedded twice. */
+  var workBuilt = false;
+  var buildWork = function(){
+    if (workBuilt) return;
+    galFigs.forEach(function(f, i){
+      var c = f.cloneNode(true);
+      c.className = "";
+      c.addEventListener("click", function(){ openLb(i); });
+      workGrid.appendChild(c);
+    });
+    workBuilt = true;
+  };
+  var openWork = function(){
+    buildWork();
+    work.classList.add("open");
+    work.setAttribute("aria-hidden", "false");
+    lockScroll(true);
+    work.querySelector(".work-body").scrollTop = 0;
+    document.getElementById("workClose").focus();
+  };
+  var closeWork = function(){
+    work.classList.remove("open");
+    work.setAttribute("aria-hidden", "true");
+    lockScroll(false);
+  };
+  document.getElementById("workOpen").addEventListener("click", openWork);
+  document.getElementById("workClose").addEventListener("click", closeWork);
+  document.getElementById("workQuote").addEventListener("click", closeWork);
+
+  document.addEventListener("keydown", function(e){
+    if (lb.classList.contains("open")){
+      if (e.key === "Escape") closeLb();
+      if (e.key === "ArrowLeft") openLb(li - 1);
+      if (e.key === "ArrowRight") openLb(li + 1);
+      return;
+    }
+    if (e.key === "Escape" && work.classList.contains("open")) closeWork();
+  });
+
+  /* ---------- reviews carousel ---------- */
+  var REVIEWS = [
+    {n:"[Customer name]", t:"[Placeholder review] Replace this with a real review. Around two or three sentences describing the job and how it went reads best on a card this size.", w:"{{TOWN}}", d:"[Date]"},
+    {n:"[Customer name]", t:"[Placeholder review] Real reviews carry far more weight than anything written on the site itself, so this section is deliberately left blank until yours are in.", w:"{{TOWN}}", d:"[Date]"},
+    {n:"[Customer name]", t:"[Placeholder review] Send over the wording from your Google or Facebook reviews and each one drops straight into a card like this.", w:"{{TOWN}}", d:"[Date]"},
+    {n:"[Customer name]", t:"[Placeholder review] Naming the actual work, a rewire, a board change, a lighting job or an EV charger, helps both customers and search engines understand what you do.", w:"{{TOWN}}", d:"[Date]"},
+    {n:"[Customer name]", t:"[Placeholder review] A first name and a town is enough. No need for full names or addresses on a public website.", w:"{{TOWN}}", d:"[Date]"},
+    {n:"[Customer name]", t:"[Placeholder review] Six is a good number to start with. The carousel handles as many as you want to add.", w:"{{TOWN}}", d:"[Date]"}
+  ];
+  var AV = ["#1E6FA6","#996800","#155376","#E9A319","#2E7FB4","#7A5200"];
+  var STAR = '<svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>';
+  var track = document.getElementById("revTrack"), pagesBox = document.getElementById("revPages");
+  REVIEWS.forEach(function(r, i){
+    var cell = document.createElement("div");
+    cell.className = "rev-cell";
+    cell.innerHTML =
+      '<article class="rev-card">' +
+        '<div class="rev-top">' +
+          '<div class="rev-av" style="background:' + AV[i % AV.length] + '">?</div>' +
+          '<div class="rev-who"><b>' + r.n + '</b><span>' + r.w + '</span></div>' +
+        '</div>' +
+        '<div class="stars" aria-label="5 out of 5">' + STAR + STAR + STAR + STAR + STAR + '</div>' +
+        '<p>' + r.t + '</p>' +
+        '<div class="rev-foot"><span class="ph">Placeholder</span> Verified customer review, ' + r.d + '</div>' +
+      '</article>';
+    track.appendChild(cell);
+  });
+
+  var perView = function(){ return window.innerWidth <= 680 ? 1 : (window.innerWidth <= 1024 ? 2 : 3); };
+  var rp = 0, revTimer, pv = perView();
+  var pageCount = function(){ return Math.max(1, Math.ceil(REVIEWS.length / pv)); };
+  var buildPages = function(){
+    pagesBox.innerHTML = "";
+    for (var i = 0; i < pageCount(); i++){
+      (function(i){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.setAttribute("aria-label", "Reviews page " + (i+1));
+        b.addEventListener("click", function(){ goRev(i); resetRev(); });
+        pagesBox.appendChild(b);
+      })(i);
+    }
+  };
+  var goRev = function(n){
+    var pc = pageCount();
+    rp = (n + pc) % pc;
+    track.style.transform = "translateX(-" + (rp * 100) + "%)";
+    pagesBox.querySelectorAll("button").forEach(function(b, i){ b.classList.toggle("on", i === rp); });
+  };
+  var resetRev = function(){
+    clearInterval(revTimer);
+    revTimer = setInterval(function(){ goRev(rp + 1); }, 6500);
+  };
+  buildPages(); goRev(0); resetRev();
+  var revView = document.getElementById("revView");
+  revView.addEventListener("mouseenter", function(){ clearInterval(revTimer); });
+  revView.addEventListener("mouseleave", resetRev);
+  document.getElementById("revPrev").addEventListener("click", function(){ goRev(rp - 1); resetRev(); });
+  document.getElementById("revNext").addEventListener("click", function(){ goRev(rp + 1); resetRev(); });
+
+  /* swipe on mobile */
+  var sx = 0, sy = 0, swiping = false;
+  revView.addEventListener("touchstart", function(e){ sx = e.touches[0].clientX; sy = e.touches[0].clientY; swiping = true; }, {passive:true});
+  revView.addEventListener("touchend", function(e){
+    if (!swiping) return;
+    swiping = false;
+    var dx = e.changedTouches[0].clientX - sx;
+    var dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)){ goRev(rp + (dx < 0 ? 1 : -1)); resetRev(); }
+  }, {passive:true});
+
+  var lastPv = pv;
+  window.addEventListener("resize", function(){
+    pv = perView();
+    if (pv !== lastPv){ lastPv = pv; buildPages(); goRev(0); resetRev(); }
+  });
+
+  /* ---------- contact form to WhatsApp ---------- */
+  document.getElementById("quoteForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = e.target;
+    var v = function(k){ return (f.elements[k] && f.elements[k].value || "").trim(); };
+    if (!v("name") || !v("phone")){
+      var bad = !v("name") ? f.elements.name : f.elements.phone;
+      bad.focus();
+      bad.style.borderColor = "#E4574C";
+      setTimeout(function(){ bad.style.borderColor = ""; }, 2200);
+      return;
+    }
+    var lines = [
+      "Hi {{BUSINESS}}, I would like a quote.",
+      "",
+      "Name: " + v("name"),
+      "Phone: " + v("phone"),
+      "Area: " + (v("area") || "Not given"),
+      "Service: " + v("service"),
+      "",
+      "Details: " + (v("detail") || "Not given")
+    ];
+    var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n"));
+    var win = window.open(url, "_blank");
+    if (!win) window.location.href = url;
+  });
+
+  /* ---------- pause timers while the tab is hidden ---------- */
+  document.addEventListener("visibilitychange", function(){
+    if (document.hidden){ clearInterval(heroTimer); clearInterval(revTimer); }
+    else { if (typeof restartHero === "function") restartHero(); resetRev(); }
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  if ("IntersectionObserver" in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {rootMargin:"0px 0px -8% 0px", threshold:0.06});
+    document.querySelectorAll(".rv").forEach(function(el, i){
+      el.style.transitionDelay = ((i % 4) * 60) + "ms";
+      io.observe(el);
+    });
+  } else {
+    document.querySelectorAll(".rv").forEach(function(el){ el.classList.add("in"); });
+  }
+})();
+</script>

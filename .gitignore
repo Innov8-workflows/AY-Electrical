@@ -1,0 +1,7 @@
+# Source media only - the build inlines everything it needs into index.html.
+# _raw is 44 MB of camera originals and must never reach the repo.
+_raw/
+_preview/
+# CI staging dir; also keeps check.js from mistaking this for a multi-page build.
+_site/
+node_modules/
