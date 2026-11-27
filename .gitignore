@@ -9,3 +9,4 @@
 !.github/**
 !_site/
 !_site/**
+_src/*.js
