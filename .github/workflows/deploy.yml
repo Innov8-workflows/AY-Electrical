@@ -1,6 +1,6 @@
-# Deploy via Actions, not the legacy Jekyll builder - that fails on several of
-# these repos. index.html is a single self-contained file with every asset inlined,
-# so the "build" is just staging that one file.
+# Deploy via Actions, not the legacy Jekyll builder. The Pages artifact is the built site in _site/
+# (node build.js && node generate.js, run locally) and nothing else: never _source/, content/, any .md,
+# site.config.js, the build scripts or _raw/.
 name: Deploy to GitHub Pages
 
 on:
@@ -26,14 +26,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Assemble site
+      - name: Check the built site
         run: |
-          mkdir -p _site
-          cp index.html _site/
+          test -f _site/index.html
+          test -f _site/assets/site.css
+          if find _site \( -name '*.md' -o -name 'site.config.js' -o -name 'build.js' -o -name 'generate.js' -o -name 'answers.json' \) | grep -q .; then echo "private file in _site"; exit 1; fi
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deployment

@@ -1,7 +1,11 @@
-# Source media only - the build inlines everything it needs into index.html.
-# _raw is 44 MB of camera originals and must never reach the repo.
-_raw/
-_preview/
-# CI staging dir; also keeps check.js from mistaking this for a multi-page build.
-_site/
-node_modules/
+# Allowlist (build-out 2026-11-27): the repo publishes the built site in _site/ and nothing else new.
+# Everything else stays on this machine: _source/ (the onboarding form), content/, build.js, generate.js,
+# site.config.js, _raw/, every .md and the reports. Files tracked before this change (the demo's
+# index.html, _src/body.html and _src/assets/) stay tracked; build.js, site.config.js and
+# _src/rebuild-from-golden.js were untracked on 2026-11-27 (older copies remain in git history).
+*
+!.gitignore
+!.github/
+!.github/**
+!_site/
+!_site/**
