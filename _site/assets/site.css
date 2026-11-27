@@ -682,6 +682,7 @@ form{background:var(--card);border:1px solid var(--card-line);border-radius:var(
 }
 
 blockquote footer{background:none;padding:0;border:0}
+body:has(.drawer.open) .wa{display:none}
 .nav-in>.brand .logo-mark,.drawer .logo-mark{background-size:contain}
 main{display:block}
 .page-head{position:relative;padding:calc(74px + clamp(38px,6vw,70px)) 0 clamp(40px,6vw,66px);background:linear-gradient(100deg,rgba(var(--ink-rgb),.94) 0%,rgba(var(--ink-rgb),.84) 52%,rgba(var(--ink-rgb),.62) 100%),var(--ink) url('page-hero.webp') center 55%/cover;color:var(--on-ink)}
