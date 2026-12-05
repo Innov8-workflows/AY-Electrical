@@ -221,7 +221,7 @@ header.nav{position:sticky;top:0;z-index:60;background:var(--ink);border-bottom:
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 
 .trust{background:var(--ink-1);border-top:1px solid var(--ink-deep)}
-.trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-top:26px;padding-bottom:26px}
 .trust-item{display:flex;align-items:center;gap:13px;color:#fff;justify-content:center}
 .trust-item svg{width:26px;height:26px;color:var(--brand-lt);flex:none}
 .trust-item .t-main,.trust-item > b{font-family:var(--display);font-weight:700;font-size:.98rem;line-height:1.15}
@@ -309,7 +309,7 @@ header.nav{position:sticky;top:0;z-index:60;background:var(--ink);border-bottom:
 .why{background:var(--ink);color:#fff;overflow:hidden;isolation:isolate}
 
 .why-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
-.why-scrim{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(var(--ink-rgb),.92) 0%,rgba(var(--ink-rgb),.74) 48%,rgba(var(--ink-rgb),.42) 100%)}
+.why-scrim{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(var(--ink-rgb),.95) 0%,rgba(var(--ink-rgb),.88) 48%,rgba(var(--ink-rgb),.7) 100%)}
 .why .h-sec{color:#fff}
 .why-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;align-items:center}
 .why-lead{color:var(--on-ink-2);font-size:1.02rem;margin-top:18px;max-width:56ch}
@@ -451,7 +451,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   .areas-scrim{background:rgba(var(--ink-rgb),.86)}
   .why-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:38px}
   .why-photo{aspect-ratio:16/11;max-height:380px}
-  .why-scrim{background:linear-gradient(180deg,rgba(var(--ink-rgb),.84) 0%,rgba(var(--ink-rgb),.78) 60%,rgba(var(--ink-rgb),.6) 100%)}
+  .why-scrim{background:linear-gradient(180deg,rgba(var(--ink-rgb),.92) 0%,rgba(var(--ink-rgb),.88) 60%,rgba(var(--ink-rgb),.8) 100%)}
   .about-photo{max-width:520px;margin:0 auto 30px;width:100%}
 }
 @media(max-width:860px){.nav-links{display:none}.burger{display:block}}
