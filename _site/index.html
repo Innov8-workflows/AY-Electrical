@@ -524,6 +524,14 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   .call-pill .num{font-size:.86rem}
   .brand .logo-img{width:128px;height:38px}
 }
+@media(max-width:350px){
+  .nav-inner{gap:8px}
+  .nav-cta{gap:4px}
+  .brand .logo-img{width:100px;height:30px}
+  .call-pill{padding:9px 10px;gap:7px}
+  .call-pill svg{display:none}
+  .call-pill .num{font-size:.8rem;white-space:nowrap}
+}
 
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease var(--rv-d,0s),transform .8s cubic-bezier(.22,1,.36,1) var(--rv-d,0s)}
 .rv.in{opacity:1;transform:none}
