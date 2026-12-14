@@ -602,6 +602,18 @@ blockquote footer{background:none;padding:0;border:0}
 .hub-card-body{display:block;padding:16px 18px 19px}
 .hub-card-body strong{display:block;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1rem;color:var(--ink);margin-bottom:5px}
 .hub-card-body span{display:block;color:var(--muted);font-size:.88rem;line-height:1.5}
+.area-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.area-photos figure{margin:0;border-radius:var(--r);overflow:hidden;background:var(--ink);box-shadow:var(--sh)}
+.area-photos img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.area-photos figcaption{padding:9px 12px 11px;font-size:13px;line-height:1.45;color:var(--muted);background:var(--paper-2)}
+.area-photos figure:only-child{grid-column:1/-1;max-width:420px}
+@media(max-width:420px){.area-photos{grid-template-columns:1fr}}
+.prose .src-note{font-size:12.5px;margin-top:8px}
+.faq-list{margin-top:8px}
+.faq-item{border-top:1px solid var(--line);padding:14px 0 4px}
+.faq-item:first-child{border-top:0}
+.prose .faq-item h3{margin:0 0 4px}
+.prose .faq-item p{margin-top:6px}
 .town-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
 @media(max-width:900px){.town-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.town-grid{grid-template-columns:1fr}}
