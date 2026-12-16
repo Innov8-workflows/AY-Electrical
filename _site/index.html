@@ -518,6 +518,8 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   .rev-sc b small{font-size:.74rem}
   .rev-sc span.lbl{font-size:.72rem;line-height:1.25;margin-top:3px}
   .rev-sc .lbl-x{display:none}
+
+  .rev-score:has(> .rev-sc:only-child){grid-template-columns:minmax(0,240px);justify-content:center}
 }
 @media(max-width:460px){
   .call-pill{padding:10px 13px}
@@ -556,7 +558,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://innov8-workflows.github.io/AY-Electrical/og-ay.jpg">
-<script type="application/ld+json" data-home-schema>{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://innov8-workflows.github.io/AY-Electrical/#website","url":"https://innov8-workflows.github.io/AY-Electrical/","name":"AY Electrical","publisher":{"@id":"https://innov8-workflows.github.io/AY-Electrical/#business"}},{"@type":"Electrician","@id":"https://innov8-workflows.github.io/AY-Electrical/#business","name":"AY Electrical","url":"https://innov8-workflows.github.io/AY-Electrical/","telephone":"+447504618944","email":"ayelectricalservicesuk@gmail.com","image":"https://innov8-workflows.github.io/AY-Electrical/assets/logo.png","logo":"https://innov8-workflows.github.io/AY-Electrical/assets/logo.png","founder":{"@type":"Person","name":"Aaron York"},"address":{"@type":"PostalAddress","addressLocality":"Leeds","addressRegion":"West Yorkshire","addressCountry":"GB"},"areaServed":[{"@type":"City","name":"Leeds"},{"@type":"City","name":"Kirkstall"},{"@type":"City","name":"Adel"},{"@type":"City","name":"Horsforth"},{"@type":"City","name":"Wakefield"},{"@type":"City","name":"Wetherby"},{"@type":"City","name":"Burley-in-Wharfedale"},{"@type":"City","name":"Harrogate"},{"@type":"City","name":"Huddersfield"},{"@type":"City","name":"Knaresborough"},{"@type":"City","name":"Goole"},{"@type":"City","name":"Sheffield"},{"@type":"AdministrativeArea","name":"Yorkshire"}],"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","telephone":"+447504618944","email":"ayelectricalservicesuk@gmail.com","areaServed":"GB","availableLanguage":"English"}]},{"@type":"WebPage","@id":"https://innov8-workflows.github.io/AY-Electrical/#page","url":"https://innov8-workflows.github.io/AY-Electrical/","name":"AY Electrical | Electrical Contractors in Leeds","description":"Electrician in Leeds for rewires, fuse board upgrades, kitchen rewires, EV chargers, fire alarms, EICRs and fault finding, for homes, landlords and builders.","isPartOf":{"@id":"https://innov8-workflows.github.io/AY-Electrical/#website"},"about":{"@id":"https://innov8-workflows.github.io/AY-Electrical/#business"}}]}</script>
+<script type="application/ld+json" data-home-schema>{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://innov8-workflows.github.io/AY-Electrical/#website","url":"https://innov8-workflows.github.io/AY-Electrical/","name":"AY Electrical","publisher":{"@id":"https://innov8-workflows.github.io/AY-Electrical/#business"}},{"@type":"Electrician","@id":"https://innov8-workflows.github.io/AY-Electrical/#business","name":"AY Electrical","url":"https://innov8-workflows.github.io/AY-Electrical/","telephone":"+447504618944","email":"ayelectricalservicesuk@gmail.com","image":"https://innov8-workflows.github.io/AY-Electrical/assets/logo.png","logo":"https://innov8-workflows.github.io/AY-Electrical/assets/logo.png","founder":{"@type":"Person","name":"Aaron York"},"sameAs":["https://www.google.com/maps?cid=16334211900114457793"],"address":{"@type":"PostalAddress","addressLocality":"Leeds","addressRegion":"West Yorkshire","addressCountry":"GB"},"areaServed":[{"@type":"City","name":"Leeds"},{"@type":"City","name":"Kirkstall"},{"@type":"City","name":"Adel"},{"@type":"City","name":"Horsforth"},{"@type":"City","name":"Wakefield"},{"@type":"City","name":"Wetherby"},{"@type":"City","name":"Burley-in-Wharfedale"},{"@type":"City","name":"Harrogate"},{"@type":"City","name":"Huddersfield"},{"@type":"City","name":"Knaresborough"},{"@type":"City","name":"Goole"},{"@type":"City","name":"Sheffield"},{"@type":"AdministrativeArea","name":"Yorkshire"}],"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","telephone":"+447504618944","email":"ayelectricalservicesuk@gmail.com","areaServed":"GB","availableLanguage":"English"}]},{"@type":"WebPage","@id":"https://innov8-workflows.github.io/AY-Electrical/#page","url":"https://innov8-workflows.github.io/AY-Electrical/","name":"AY Electrical | Electrical Contractors in Leeds","description":"Electrician in Leeds for rewires, fuse board upgrades, kitchen rewires, EV chargers, fire alarms, EICRs and fault finding, for homes, landlords and builders.","isPartOf":{"@id":"https://innov8-workflows.github.io/AY-Electrical/#website"},"about":{"@id":"https://innov8-workflows.github.io/AY-Electrical/#business"}}]}</script>
 </head>
 <body>
 
@@ -637,6 +639,13 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
       <div><div class="t-main">Fully Qualified</div><div class="t-sub">Every job done by Aaron himself</div></div>
     </div>
+  </div>
+</section>
+
+<section class="acc-strip s-tint" aria-label="Accreditations">
+  <div class="wrap">
+    <span class="acc-strip-label">Rated by customers on</span>
+    <a href="https://www.google.com/maps?cid=16334211900114457793" target="_blank" rel="noopener"><img loading="lazy" src="assets/home/badge-google.svg" alt="" width="52" height="52">Google</a>
   </div>
 </section>
 
@@ -825,6 +834,112 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   </div>
 </section>
 
+<section class="reviews pad" id="reviews">
+  <div class="wrap center">
+    <span class="eyebrow">Reviews</span>
+    <h2 class="h-sec">What Our Customers Say</h2>
+    <p class="lead">Every review Aaron has on Google, word for word.</p>
+    <div class="rev-score">
+      <a class="rev-sc" href="https://www.google.com/maps?cid=16334211900114457793" target="_blank" rel="noopener"><span class="rev-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></span><span><b>5.0<small>/5</small></b><span class="lbl">9 reviews<span class="lbl-x"> on Google</span></span></span></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="rev-view" id="revView"><div class="rev-track" id="revTrack"></div></div>
+    <div class="rev-ctrls">
+      <button class="rev-arrow" id="revPrev" aria-label="Previous reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+      <div class="rev-dots" id="revDots"></div>
+      <button class="rev-arrow" id="revNext" aria-label="Next reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+    <div class="see-all"><a class="btn btn-outline" href="reviews/">Read All Our Reviews <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+  </div>
+</section>
+
+<style>
+.acc{position:relative;overflow:hidden;isolation:isolate}
+.acc-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
+.acc-scrim{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(var(--ink-rgb),.80) 0%,rgba(var(--ink-rgb),.70) 50%,rgba(var(--ink-rgb),.90) 100%)}
+.acc-photo .acc-card{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.acc-grid{display:grid;gap:16px;margin:38px auto 0;grid-template-columns:repeat(4,minmax(0,1fr))}
+.acc-n1{grid-template-columns:minmax(0,340px);justify-content:center}
+.acc-n2{grid-template-columns:repeat(2,minmax(0,340px));justify-content:center}
+.acc-n3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1040px}
+@media(max-width:1024px){.acc-n3,.acc-n4{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}}
+.acc-card{display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--card);border:1px solid var(--card-line);border-radius:var(--r-lg);padding:30px 22px 24px;box-shadow:var(--sh);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.acc-card:hover{transform:translateY(-4px);border-color:var(--card-line-hi);box-shadow:var(--sh-lg)}
+.acc-card--award{border-color:rgba(var(--brand-rgb),.5);background-image:linear-gradient(180deg,rgba(var(--brand-rgb),.10),rgba(var(--brand-rgb),.02))}
+.acc-badge{width:112px;height:112px;object-fit:contain;margin-bottom:16px}
+.acc-award-logo{width:190px;height:112px;object-fit:contain;margin-bottom:16px}
+.acc-card h3{font-family:var(--font-display);font-size:21px;color:var(--fg);margin-bottom:6px;text-wrap:balance}
+.acc-stat{font-family:var(--font-display);font-weight:700;font-size:14.5px;color:var(--accent);margin-bottom:10px}
+.acc-card p{font-size:14.5px;line-height:1.6;color:var(--fg-muted);margin-bottom:16px;flex:1}
+.acc-link{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-display);font-weight:700;font-size:14px;color:var(--fg);border-bottom:1px solid var(--card-line-hi);padding-bottom:2px}
+.acc-link .icon{width:15px;height:15px}
+
+.acc-strip{padding-block:26px}
+.acc-strip .wrap{display:flex;align-items:center;justify-content:center;gap:16px 40px;flex-wrap:wrap}
+.acc-strip-label{font-family:var(--font-display);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-muted)}
+.acc-strip a{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--fg);transition:transform .2s ease}
+.acc-strip a:hover{transform:translateY(-2px)}
+.acc-strip img{width:52px;height:52px;object-fit:contain}
+.acc-strip-track{display:contents}
+.acc-strip-dup{display:none!important}
+@keyframes accStripSlide{to{transform:translateX(-50%)}}
+@media(max-width:680px) and (prefers-reduced-motion:reduce){.acc-strip--slide .wrap{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.acc-strip--slide .wrap::-webkit-scrollbar{display:none}.acc-strip--slide .acc-strip-track{animation:none!important;padding-inline:24px 0}.acc-strip.acc-strip--slide .acc-strip-track .acc-strip-dup{display:none!important}}
+
+.hero-award{display:inline-flex;align-items:center;gap:9px;align-self:center;margin-bottom:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);color:#fff;font-family:var(--font-display);font-weight:700;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;border-radius:999px;transition:background .2s ease}
+.hero-award:hover{background:rgba(255,255,255,.18)}
+.hero-award i{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+
+.foot-accred{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding:22px 0;margin-top:8px}
+.foot-accred-label{font-family:var(--font-display);font-weight:700;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--on-ink-muted);margin-right:8px}
+.foot-accred a{transition:transform .2s ease}
+.foot-accred a:hover{transform:translateY(-2px)}
+.foot-accred .fa-badge{width:52px;height:52px;border-radius:50%;background:#fff;padding:5px;display:grid;place-items:center}
+.foot-accred .fa-badge img{width:100%;height:100%;object-fit:contain}
+.foot-accred .fa-award img{height:44px;width:auto;display:block}
+@media(max-width:680px){
+  .acc-grid[class]{margin-top:26px;gap:10px;grid-template-columns:1fr;max-width:none}
+  .acc-card{display:grid;grid-template-columns:68px 1fr;column-gap:14px;align-items:start;text-align:left;padding:18px 16px}
+  .acc-card>*{grid-column:2}
+  .acc-badge,.acc-award-logo{grid-column:1;grid-row:1 / span 4;width:68px;height:68px;margin:0}
+  .acc-card h3{font-size:18px;margin-bottom:2px}
+  .acc-stat{margin-bottom:6px}
+  .acc-card p{font-size:13.6px;margin-bottom:10px}
+  .acc-strip .wrap{gap:12px 22px}
+  .acc-strip-label{flex-basis:100%;text-align:center}
+  .acc-strip img{width:44px;height:44px}
+  .acc-strip--slide{overflow:hidden}
+  .acc-strip--slide .wrap{display:block;padding-inline:0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%)}
+  .acc-strip--slide .wrap>.acc-strip-label{display:block;margin-bottom:14px}
+  .acc-strip--slide .acc-strip-track{display:flex;align-items:center;width:max-content;animation:accStripSlide calc(var(--acc-n,5)*4.5s) linear infinite}
+  .acc-strip--slide .acc-strip-track>*{flex:none;margin-right:30px;white-space:nowrap}
+  .acc-strip--slide .acc-strip-dup{display:inline-flex!important}
+  .acc-strip--slide .acc-strip-track:hover,.acc-strip--slide .acc-strip-track:focus-within,.acc-strip--slide .acc-strip-track:active{animation-play-state:paused}
+  .acc-strip--slide a:hover{transform:none}
+  .hero-award{font-size:10px;letter-spacing:.1em;padding:7px 13px}
+}
+</style>
+<section class="sec acc s-dark acc-photo" id="accreditations">
+  <div class="acc-bg" style="background-image:url('assets/home/areas.webp')" role="img" aria-label="A house front with an EV charger by the garage and wall lights either side of the door"></div>
+  <div class="acc-scrim"></div>
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Accreditations</span>
+      <h2 class="title">Rated by Our Customers</h2>
+      <p class="lede">The badge links to Aaron's Google profile, so you can read every review for yourself.</p>
+    </div>
+    <div class="acc-grid acc-n1 rv">
+      <a class="acc-card" href="https://www.google.com/maps?cid=16334211900114457793" target="_blank" rel="noopener">
+        <img class="acc-badge" loading="lazy" src="assets/home/badge-google.svg" alt="Google logo" width="112" height="112">
+        <h3>Google</h3>
+        <div class="acc-stat">5.0 from 9 reviews</div>
+        <p>Nine reviews on Google, every one of them five stars.</p>
+        <span class="acc-link">View our profile <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="about pad" id="about">
   <div class="wrap about-grid">
     <div class="about-photo">
@@ -982,6 +1097,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
         <ul class="foot-links">
           <li><a href="our-work/">Our Work</a></li>
           <li><a href="about/">About Us</a></li>
+          <li><a href="reviews/">Reviews</a></li>
           <li><a href="areas-we-cover/">Areas We Cover</a></li>
           <li><a href="faqs/">FAQs</a></li>
           <li><a href="contact/">Get a Quote</a></li>
@@ -999,7 +1115,10 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
         </ul>
       </div>
     </div>
-
+    <div class="foot-accred">
+      <span class="foot-accred-label">Accreditations</span>
+      <a class="fa-badge" href="https://www.google.com/maps?cid=16334211900114457793" target="_blank" rel="noopener" aria-label="AY Electrical on Google"><img loading="lazy" src="assets/home/badge-google.svg" alt="" width="42" height="42"></a>
+    </div>
     <div class="foot-bottom">
       <span>© <span id="yr">2026</span> AY Electrical. All rights reserved.</span>
       <span>Website by <a class="credit" href="https://innov8workflows.co.uk/" target="_blank" rel="noopener">Innov8 Workflows</a></span>
@@ -1182,6 +1301,97 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
       requestAnimationFrame(step);
     }
   });
+
+  (function(){
+    var reviews = [
+      {"src":"g","h":"Haaris Ahmed","w":"Google review","t":"I would highly recommend AY Electrical to anyone looking for a reliable, trustworthy and highly skilled electrician. I have been using Arron for a number of years, and throughout that time he has consistently provided an outstanding service. He has looked after the property maintenance across several of my properties and has also carried out the electrical wiring on a number of property development projects.\n\nArron’s knowledge, expertise and attention to detail are second to none. He is always on hand when needed, extremely reliable and takes real pride in the quality of his work. His professionalism and customer service are equally impressive, making him someone I can always depend on.\n\nI wouldn’t hesitate to recommend AY Electrical!","foot":"Review left on Google"},
+      {"src":"g","h":"Gemma Isherwood","w":"Google review","t":"Had some issues with my electrics and struggled to get someone out as I didn't know what was wrong so couldn't give them clear information re the job. All i knew was things kept tripping and all electric would to out. Aaron came out super quick and managed to get everything sorted. Will definitely use again. Very fair price and friendly service. Thank you!","foot":"Review left on Google"},
+      {"src":"g","h":"Chris","w":"Google review","t":"Aaron was recommended to us by a friend and we have been delighted with the recommendation! His work is excellent and he gave us various different options on the work we wanted doing. All the pricing was discussed and agreed prior to starting and the work was carried out really quickly and the house left spotless! Will definitely be using AY electrical for all our work from now on and will be recommending him to friends & family!","foot":"Review left on Google"},
+      {"src":"g","h":"Helen France","w":"Google review","t":"Aaron did my whole house when I moved here was amazing and did a great job I would recommend him to anyone","foot":"Review left on Google"},
+      {"src":"g","h":"adele","w":"Google review","t":"⭐⭐⭐⭐⭐ Outstanding service – highly recommend!\nAbsolutely brilliant service from start to finish. The electrician was professional, friendly, reliable and arrived on time. The standard of work was excellent, everything was completed to a really high standard and great care was taken to make sure everything was left clean and tidy.\nCommunication was fantastic throughout, everything was explained clearly and nothing was too much trouble. It's refreshing to find someone who takes such pride in their work and genuinely cares about providing a great service.\nI wouldn't hesitate to use them again or recommend them to family and friends. If you're looking for a trustworthy, reliable electrician who does a fantastic job, look no further!\nThank you for such a great service!","foot":"Review left on Google"},
+      {"src":"g","h":"sherry oragwu","w":"Google review","t":"I would highly recommend Aaron. He was professional, yet super friendly and approachable throughout. The work was completed to a high standard and he took care to ensure that everything was done properly. A great service and I wouldn’t hesitate to call on him again.  😊 …","foot":"Review left on Google"},
+      {"src":"g","h":"Jy-mel Coleman","w":"Google review","t":"Aaron came out to do some work for me and he was polite, hardworking and the standard of his works were great.\nHe got recommended to me and I have and will recommend him to others!","foot":"Review left on Google"},
+      {"src":"g","h":"Dawn Isherwood","w":"Google review","t":"Aaron , is a very efficient electrician turns up on time and his prices are very competitive","foot":"Review left on Google"},
+      {"src":"g","h":"Kal John","w":"Google review","t":"Excellent service was polite and efficient","foot":"Review left on Google"}
+    ];
+    var STAR = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>';
+    var LOGOS = {
+      g: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>',
+      f: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>'
+
+    };
+    var FOOT = { g: "Review left on Google", f: "Recommended on Facebook" };
+    var track = document.getElementById("revTrack"), dotsWrap = document.getElementById("revDots");
+    function esc(s){ return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+    reviews.forEach(function(r){
+      var cell = document.createElement("div");
+      cell.className = "rev-cell";
+      cell.innerHTML =
+        '<article class="rev-card">' +
+          '<div class="rev-top"><div class="rev-av">' + (LOGOS[r.src] || LOGOS.g) + '</div>' +
+          '<div class="rev-who"><b>' + esc(r.h) + '</b><span>' + esc(r.w) + '</span></div></div>' +
+          '<div class="rev-stars" role="img" aria-label="Rated 5 out of 5">' + STAR + STAR + STAR + STAR + STAR + '</div>' +
+          '<div class="rev-body"><p>' + esc(r.t) + '</p><button type="button" class="rev-more" hidden>Read more</button></div>' +
+          '<div class="rev-foot">' + esc(r.foot || FOOT[r.src] || ("Verified " + r.src + " review" + (r.d ? ", " + r.d : ""))) + '</div>' +
+        '</article>';
+      track.appendChild(cell);
+    });
+    function clampCheck(){
+      track.querySelectorAll(".rev-card").forEach(function(card){
+        if (card.classList.contains("open")) return;
+        var p = card.querySelector(".rev-body p");
+        card.querySelector(".rev-more").hidden = p.scrollHeight <= p.clientHeight + 2;
+      });
+    }
+    track.addEventListener("click", function(e){
+      var b = e.target.closest(".rev-more");
+      if (!b) return;
+      var card = b.closest(".rev-card"), open = card.classList.toggle("open");
+      b.textContent = open ? "Show less" : "Read more";
+    });
+    clampCheck();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(clampCheck);
+    window.addEventListener("resize", clampCheck);
+    function perView(){ return window.innerWidth <= 680 ? 1 : (window.innerWidth <= 1024 ? 2 : 3); }
+    var pv = perView(), page = 0, timer;
+    function pages(){ return Math.max(1, Math.ceil(reviews.length / pv)); }
+    function buildDots(){
+      dotsWrap.innerHTML = "";
+      for (var i = 0; i < pages(); i++){
+        (function(i){
+          var b = document.createElement("button");
+          b.type = "button";
+          b.setAttribute("aria-label", "Reviews page " + (i+1));
+          b.addEventListener("click", function(){ go(i); reset(); });
+          dotsWrap.appendChild(b);
+        })(i);
+      }
+    }
+    function go(n){
+      var pc = pages();
+      page = (n + pc) % pc;
+      track.style.transform = "translateX(-" + (page*100) + "%)";
+      dotsWrap.querySelectorAll("button").forEach(function(b, k){ b.classList.toggle("active", k === page); });
+    }
+    function reset(){ clearInterval(timer); timer = setInterval(function(){ go(page+1); }, 6500); }
+    buildDots(); go(0); reset();
+    var view = document.getElementById("revView");
+    view.addEventListener("mouseenter", function(){ clearInterval(timer); });
+    view.addEventListener("mouseleave", reset);
+    document.getElementById("revPrev").addEventListener("click", function(){ go(page-1); reset(); });
+    document.getElementById("revNext").addEventListener("click", function(){ go(page+1); reset(); });
+    var sx = 0, sy = 0;
+    view.addEventListener("touchstart", function(e){ sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive:true});
+    view.addEventListener("touchend", function(e){
+      var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)){ go(page + (dx < 0 ? 1 : -1)); reset(); }
+    }, {passive:true});
+    window.addEventListener("resize", function(){
+      var n = perView();
+      if (n !== pv){ pv = n; buildDots(); go(0); reset(); }
+    });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden) clearInterval(timer); else reset(); });
+  })();
 
   (function(){
     var items = Array.prototype.slice.call(document.querySelectorAll("#galGrid .gal-item"));
